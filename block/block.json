@@ -1,0 +1,20 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "gaplessly/booking",
+	"title": "Gaplessly Booking",
+	"category": "embed",
+	"icon": "calendar-alt",
+	"description": "Your Gaplessly booking form, on the page or behind a Book now button.",
+	"keywords": [ "booking", "reservation", "appointment", "gaplessly" ],
+	"textdomain": "gaplessly-booking",
+	"attributes": {
+		"slug": { "type": "string", "default": "" },
+		"mode": { "type": "string", "enum": [ "inline", "popup" ], "default": "inline" },
+		"label": { "type": "string", "default": "" },
+		"color": { "type": "string", "default": "" },
+		"position": { "type": "string", "enum": [ "right", "left" ], "default": "right" }
+	},
+	"supports": { "html": false },
+	"editorScript": "file:./index.js"
+}
